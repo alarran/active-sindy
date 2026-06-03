@@ -1,0 +1,17 @@
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+seaborn>=0.12
+
+# SINDy
+pysindy>=1.7
+
+# PDE simulation
+# JAX requires a platform-specific install — choose one:
+#   CPU:  pip install "jax[cpu]"
+#   GPU:  pip install "jax[cuda12]"
+# Then install exponax normally.
+jax>=0.4.14
+exponax>=0.1.0
+
+ipython>=8.0
